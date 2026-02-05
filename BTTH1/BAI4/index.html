@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập 4</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            margin: 20px;
+        }
+
+        .container {
+            border: 1px solid #ccc;
+            padding: 10px;
+            width: 600px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-weight: bold;
+            border-bottom: 3px solid #ccc;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            margin-top: 15px;
+        }
+
+        .form-row {
+            display: flex;
+            margin-bottom: 8px;
+            align-items: flex-start;
+        }
+
+        .label {
+            width: 140px;
+            /* Width for labels */
+            font-weight: bold;
+            padding-top: 3px;
+        }
+
+        .input-field {
+            flex-grow: 1;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 3px;
+            border: 1px solid #999;
+            box-sizing: border-box;
+        }
+
+        /* Specific adjustments */
+        .radio-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .radio-option {
+            margin-bottom: 2px;
+        }
+
+        .date-icon {
+            float: right;
+            margin-left: 5px;
+            cursor: pointer;
+        }
+
+        .reports-to-select {
+            padding: 2px;
+        }
+
+        /* Rich Text Editor Simulation */
+        .editor-container {
+            border: 1px solid #ccc;
+            width: 100%;
+        }
+
+        .editor-toolbar {
+            background-color: #f0f0f0;
+            border-bottom: 1px solid #ccc;
+            padding: 5px;
+        }
+
+        .editor-toolbar img {
+            vertical-align: middle;
+            margin-right: 5px;
+        }
+
+        .editor-content {
+            padding: 10px;
+            height: 100px;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 14px;
+        }
+
+        /* Captcha Simulation */
+        .captcha-text {
+            font-family: "Courier New", Courier, monospace;
+            font-size: 20px;
+            letter-spacing: 5px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .captcha-hint {
+            font-size: 11px;
+            float: right;
+            color: #666;
+            margin-right: 180px;
+        }
+
+        .footer {
+            border-top: 2px solid #ccc;
+            margin-top: 15px;
+            padding-top: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-buttons button {
+            padding: 5px 10px;
+            margin-left: 5px;
+            cursor: pointer;
+            border: 1px solid #666;
+            background-color: #444;
+            color: white;
+            font-size: 12px;
+        }
+
+        .footer-buttons button.cancel {
+            background-color: #444;
+        }
+
+        .icon-btn {
+            background: #444;
+            color: white;
+            border: none;
+            padding: 2px 6px;
+            margin-right: 2px;
+            font-size: 12px;
+            cursor: pointer;
+        }
+
+        /* Icons simulation with text if needed */
+        .toolbar-icon {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            background-color: #ccc;
+            margin-right: 2px;
+            text-align: center;
+            font-size: 10px;
+            line-height: 16px;
+            color: #555;
+            cursor: pointer;
+        }
+
+        .help-icon {
+            font-size: 11px;
+            margin-left: 5px;
+            font-weight: bold;
+        }
+
+        .calendar-icon {
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="section-title" style="margin-top: 0;">Basic Info</div>
+
+        <div class="form-row">
+            <div class="label">Employee ID</div>
+            <div class="input-field" style="padding-top: 3px;">9</div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">Last Name</div>
+            <div class="input-field" style="font-weight: bold; padding-top: 3px;">Dodsworth</div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">First Name</div>
+            <div class="input-field">
+                <input type="text" value="Anne">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">Gender</div>
+            <div class="input-field radio-group">
+                <label class="radio-option"><input type="radio" name="gender"> Male</label>
+                <label class="radio-option"><input type="radio" name="gender"> Female</label>
+                <label class="radio-option"><input type="radio" name="gender"> XXX</label>
+                <label class="radio-option"><input type="radio" name="gender" checked> ZZZ</label>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">Title</div>
+            <div class="input-field">
+                <input type="text" value="Sales Representative">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">Suffix</div>
+            <div class="input-field">
+                <input type="text" value="Ms.">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">BirthDate</div>
+            <div class="input-field">
+                <input type="text" value="1969-07-02 00:00:00" style="width: 95%;"> <span class="help-icon">(?)</span>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">HireDate</div>
+            <div class="input-field">
+                <input type="text" value="1994-11-15 00:00:00">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">SSN # (if applicable)</div>
+            <div class="input-field">
+                <input type="text" value="">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">Reports To</div>
+            <div class="input-field">
+                <select class="reports-to-select">
+                    <option>Buchanan</option>
+                </select>
+            </div>
+        </div>
+
+
+        <div class="section-title">Contact Info</div>
+
+        <div class="form-row">
+            <div class="label">Email</div>
+            <div class="input-field">
+                <input type="text" placeholder="name@example.com">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">Address</div>
+            <div class="input-field">
+                <input type="text" value="7 Houndstooth Rd.">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">City</div>
+            <div class="input-field">
+                <input type="text" value="London">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">Region</div>
+            <div class="input-field">
+                <input type="text" value="">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">Postal Code</div>
+            <div class="input-field">
+                <input type="text" value="WG2 7LT">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">Country</div>
+            <div class="input-field">
+                <select style="width: 140px;">
+                    <option>Russian Federation</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">US Home Phone</div>
+            <div class="input-field">
+                <input type="text" value="(234)234-2342">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">Photo</div>
+            <div class="input-field">
+                <input type="text" value="EmpID9.bmp">
+            </div>
+        </div>
+
+
+        <div class="section-title">Optional Info</div>
+
+        <div class="form-row">
+            <div class="label">Notes</div>
+            <div class="input-field">
+                <div class="editor-container">
+                    <div class="editor-toolbar">
+                        <!-- Simulating toolbar icons -->
+                        <span class="toolbar-icon">B</span>
+                        <span class="toolbar-icon">I</span>
+                        <span class="toolbar-icon">U</span>
+                        <span style="border-left: 1px solid #aaa; margin: 0 5px;"></span>
+                        <span class="toolbar-icon">=</span>
+                        <span class="toolbar-icon">=</span>
+                        <span class="toolbar-icon">=</span>
+                    </div>
+                    <div class="editor-content">
+                        Anne has a BA degree in English from St. Lawrence College.<br>
+                        She is fluent in French and German.ZZZ
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">Preferred Shift</div>
+            <div class="input-field">
+                <div><input type="checkbox"> Regular</div>
+                <div><input type="checkbox" checked> Gravy Yard</div>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">Active?</div>
+            <div class="input-field">
+                <input type="checkbox" checked>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="label">Are you human?</div>
+            <div class="input-field">
+                <div class="captcha-text">TIDAWO</div>
+                <div class="captcha-hint">Click to change</div>
+                <input type="text">
+            </div>
+        </div>
+
+        <div class="footer">
+            <div>
+                <button class="icon-btn">&lt;</button>
+                <button class="icon-btn">&gt;</button>
+            </div>
+            <div class="footer-buttons">
+                <button class="submit">💾 Submit</button>
+                <button class="cancel">✖ Cancel</button>
+            </div>
+        </div>
+        <div style="font-size: 11px; margin-top: 5px;">* required</div>
+
+    </div>
+
+</body>
+
+</html>

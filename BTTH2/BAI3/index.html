@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&family=Oleo+Script:wght@700&family=Quicksand:wght@300;500;700&display=swap"
+        rel="stylesheet" />
+    <title>BAI3 - Wireframe Typography</title>
+    <style>
+        body {
+            font-family: 'Raleway', Arial, sans-serif;
+            background-color: #333;
+            /* Dark background similar to top/bottom edges */
+            display: flex;
+            justify-content: center;
+            padding: 40px;
+            margin: 0;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: white;
+            width: 1000px;
+            padding: 60px 80px;
+            border-left: 2px solid #5bc0de;
+            /* Light blue left border */
+            border-right: 2px solid #5bc0de;
+            border-bottom: 2px solid #5bc0de;
+            box-sizing: border-box;
+            background-clip: padding-box;
+        }
+
+        .main-heading {
+            text-align: center;
+            font-family: 'Quicksand', 'Courier New', Courier, monospace;
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 50px;
+            font-weight: normal;
+            line-height: 1.6;
+        }
+
+        .content-area {
+            display: flex;
+            gap: 40px;
+        }
+
+        /* Sidebar styling */
+        .sidebar {
+            flex: 1;
+            background-color: white;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            /* Soft drop shadow */
+            border-radius: 2px;
+            font-family: 'Quicksand', 'Courier New', Courier, monospace;
+        }
+
+        .sidebar h2 {
+            font-size: 16px;
+            color: #444;
+            line-height: 1.5;
+            margin-top: 0;
+            margin-bottom: 20px;
+            font-weight: normal;
+        }
+
+        .sidebar p {
+            font-size: 12px;
+            color: #888;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .author-name {
+            font-size: 14px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+            font-family: 'Quicksand', 'Courier New', Courier, monospace;
+        }
+
+        .author-title {
+            font-size: 11px;
+            color: #5bc0de;
+            /* Light blue */
+            font-family: 'Quicksand', 'Courier New', Courier, monospace;
+        }
+
+        /* Main text column styling */
+        .main-text {
+            flex: 2;
+            padding-top: 10px;
+        }
+
+        .main-text p {
+            font-family: 'Quicksand', 'Courier New', Courier, monospace;
+            font-size: 14px;
+            color: #666;
+            line-height: 2;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        /* Special bold styling for the second paragraph text */
+        .main-text p.bold-text {
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 class="main-heading">
+            Wireframe Connects the Underlying<br>
+            Conceptual Structure
+        </h1>
+
+        <div class="content-area">
+
+            <aside class="sidebar">
+                <h2>Wireframe Connects the Underlying Conceptual Structure</h2>
+                <p>
+                    Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live
+                    the blind texts far from the countries Vokalia and Consonantia, there live the blind texts.
+                </p>
+                <div class="author-name">Louie Jie Mahusay</div>
+                <div class="author-title">CEO, Founder</div>
+            </aside>
+
+            <main class="main-text">
+                <p>
+                    Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live
+                    the blind texts far from the countries Vokalia and Consonantia, there live the blind texts.
+                </p>
+
+                <p class="bold-text">
+                    Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live
+                    the blind texts far from the countries Vokalia and Consonantia, there live the blind texts.
+                </p>
+
+                <p>
+                    Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live
+                    the blind texts far from the countries Vokalia and Consonantia, there live the blind texts far away,
+                    behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind
+                    texts far from the countries Vokalia and Consonantia, there live the blind texts.
+                </p>
+            </main>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joe's Travel Page - BAI2</title>
+    <style>
+        /* CSS Reset & Basic Setup */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0ebf8;
+            /* display: flex;
+            justify-content: center; */
+            padding: 0;
+            margin: 0;
+        }
+
+        /* Container to simulate the frame shown in the mockup */
+        .wrapper {
+            width: 100%;
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            /* outline: 5px solid #ff69b4; Mockup pink outline for visual reference */
+            overflow: hidden;
+        }
+
+        /* ----- HEADER ----- */
+        header {
+            position: relative;
+            height: 400px;
+            background-image: url('assets/ocean.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+        }
+
+        .logo {
+            font-family: 'Brush Script MT', cursive, sans-serif;
+            font-size: 28px;
+            color: #ffd700;
+            /* Gold */
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+        }
+
+        /* Hero Banner inside Header */
+        .hero {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: rgba(50, 50, 50, 0.85);
+            /* Dark semi-transparent box */
+            padding: 40px 60px;
+            text-align: center;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .hero h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-size: 12px;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+            color: #ccc;
+        }
+
+        .btn-discover {
+            background-color: #ffd700;
+            color: black;
+            border: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            font-size: 12px;
+            cursor: pointer;
+            border-radius: 3px;
+        }
+
+        /* ----- MAIN CONTENT ----- */
+        main {
+            background-color: #e0f7fa;
+            /* Very light cyan matching the water in mockup */
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 20px;
+            color: #333;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+
+        .highlights {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            padding: 0 20px;
+        }
+
+        .highlight-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            width: 30%;
+        }
+
+        .highlight-img {
+            height: 150px;
+            background-color: #ddd;
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Backgrounds for highlights based on the assets folder */
+        .img-miami {
+            background-image: url('assets/cities/miami.jpg');
+        }
+
+        .img-munich {
+            background-image: url('assets/cities/munich.jpg');
+        }
+
+        .img-barcelona {
+            background-image: url('assets/cities/barcelona.jpg');
+        }
+
+        .highlight-caption {
+            padding: 15px;
+            font-size: 12px;
+            font-weight: bold;
+            color: #1eb394;
+            /* Cyan text */
+            letter-spacing: 1px;
+        }
+
+        /* ----- FOOTER ----- */
+        footer {
+            background-color: #222;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .social-icon {
+            width: 30px;
+            height: 30px;
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            cursor: pointer;
+            filter: brightness(0) invert(1);
+            /* Make icons white regardless of original color */
+        }
+
+        .icon-insta {
+            background-image: url('assets/icons/insta.png');
+        }
+
+        .icon-fb {
+            background-image: url('assets/icons/facebook.png');
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="wrapper">
+        <!-- HEADER -->
+        <header>
+            <nav>
+                <div class="logo">TRAVEL GOALS</div>
+                <ul class="nav-links">
+                    <li><a href="#">Destinations</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
+            <div class="hero">
+                <h1>JOE's TRAVEL PAGE</h1>
+                <p>LET'S EXPLORE THE WORLD TOGETHER!</p>
+                <button class="btn-discover">Discover places</button>
+            </div>
+        </header>
+
+        <!-- MAIN -->
+        <main>
+            <section>
+                <h2 class="section-title">HIGHLIGHTS</h2>
+                <div class="highlights">
+                    <article class="highlight-card">
+                        <div class="highlight-img img-miami"></div>
+                        <div class="highlight-caption">MIAMI USA</div>
+                    </article>
+
+                    <article class="highlight-card">
+                        <div class="highlight-img img-munich"></div>
+                        <div class="highlight-caption">MUNICH GERMANY</div>
+                    </article>
+
+                    <article class="highlight-card">
+                        <div class="highlight-img img-barcelona"></div>
+                        <div class="highlight-caption">BARCELONA SPAIN</div>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+        <footer>
+            <div class="social-icon icon-insta" title="Instagram"></div>
+            <div class="social-icon icon-fb" title="Facebook"></div>
+        </footer>
+    </div>
+
+</body>
+
+</html>

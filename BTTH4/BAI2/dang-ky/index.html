@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Đăng Ký (BTTH4 - Bài 2.1)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form id="registerForm" class="card">
+        <h2>Đăng Ký Tài Khoản</h2>
+
+        <div class="form-group">
+          <label for="fullname">Họ và tên *</label>
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Vd: Nguyễn Văn A"
+          />
+          <span class="error-msg" id="fullnameError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="email@domain.com"
+          />
+          <span class="error-msg" id="emailError"></span>
+        </div>
+        <div class="form-group">
+          <label for="phone">Số điện thoại *</label>
+          <input
+            type="text"
+            id="phone"
+            name="phone"
+            placeholder="Vd: 0987654321"
+          />
+          <span class="error-msg" id="phoneError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Mật khẩu *</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Tối thiểu 8 ký tự, 1 HOA, 1 thường, 1 số"
+          />
+          <span class="error-msg" id="passwordError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="confirmPassword">Xác nhận mật khẩu *</label>
+          <input
+            type="password"
+            id="confirmPassword"
+            name="confirmPassword"
+            placeholder="Nhập lại mật khẩu"
+          />
+          <span class="error-msg" id="confirmPasswordError"></span>
+        </div>
+
+        <div class="form-group radio-group">
+          <label>Giới tính *</label>
+          <div class="options">
+            <label><input type="radio" name="gender" value="nam" /> Nam</label>
+            <label><input type="radio" name="gender" value="nu" /> Nữ</label>
+            <label
+              ><input type="radio" name="gender" value="khac" /> Khác</label
+            >
+          </div>
+          <span class="error-msg" id="genderError"></span>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <label>
+            <input type="checkbox" id="terms" name="terms" />
+            Tôi đồng ý với các điều khoản dịch vụ *
+          </label>
+          <span class="error-msg" id="termsError"></span>
+        </div>
+
+        <button type="submit" id="submitBtn">Đăng Ký</button>
+      </form>
+
+      <div id="successMessage" class="card success-card" style="display: none">
+        <h2>Đăng ký thành công! 🎉</h2>
+        <p>
+          Chào mừng <strong id="successName"></strong> đã trở thành thành viên.
+        </p>
+      </div>
+    </div>
+
+    <script src="validator.js"></script>
+  </body>
+</html>

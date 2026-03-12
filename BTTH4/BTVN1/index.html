@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nâng cấp Form Đăng Ký (BTTH4 - BTVN 1)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form id="registerForm" class="card">
+        <h2>Đăng Ký Tài Khoản VIP</h2>
+
+        <div class="form-group">
+          <label for="fullname">Họ và tên *</label>
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Vd: Nguyễn Văn A"
+          />
+          <div class="char-count" id="nameCharCount">0/50</div>
+          <span class="error-msg" id="fullnameError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Mật khẩu *</label>
+          <div class="input-icon-wrapper">
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Mật khẩu của bạn..."
+            />
+            <button
+              type="button"
+              id="togglePasswordBtn"
+              class="toggle-btn"
+              title="Hiện mật khẩu"
+            >
+              👁️
+            </button>
+          </div>
+
+          <div class="strength-meter">
+            <div class="strength-bar" id="strengthBar"></div>
+          </div>
+          <div class="strength-text" id="strengthText">Độ mạnh: Chưa nhập</div>
+
+          <span class="error-msg" id="passwordError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="confirmPassword">Xác nhận mật khẩu *</label>
+          <div class="input-icon-wrapper">
+            <input
+              type="password"
+              id="confirmPassword"
+              name="confirmPassword"
+              placeholder="Nhập lại mật khẩu"
+            />
+            <button
+              type="button"
+              id="toggleConfirmPasswordBtn"
+              class="toggle-btn"
+              title="Hiện mật khẩu"
+            >
+              👁️
+            </button>
+          </div>
+          <span class="error-msg" id="confirmPasswordError"></span>
+        </div>
+
+        <button type="submit" id="submitBtn">Đăng Ký Ngay</button>
+      </form>
+
+      <div id="successMessage" class="card success-card" style="display: none">
+        <h2>Thành công! 🎉</h2>
+        <p>Đã tạo tài khoản với độ bảo mật cao.</p>
+      </div>
+    </div>
+
+    <script src="validator.js"></script>
+  </body>
+</html>
